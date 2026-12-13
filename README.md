@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:06/12/2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,94 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMU Schedule</title>
 
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <h2 class="text-center text-primary mb-4">
+            CAMU CLASS SCHEDULE
+        </h2>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover text-center">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Day</th>
+                        <th>9:00 - 10:00</th>
+                        <th>10:00 - 11:00</th>
+                        <th>11:00 - 12:00</th>
+                        <th>12:00 - 1:00</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Python</td>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                        <td rowspan="5" class="table-warning">Lunch Break</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Java</td>
+                        <td>Physics</td>
+                        <td>Python Lab</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>DBMS</td>
+                        <td>Mathematics</td>
+                        <td>Web Technology</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thursday</td>
+                        <td>Cyber Security</td>
+                        <td>Java</td>
+                        <td>English</td>
+                    </tr>
+
+                    <tr>
+                        <td>Friday</td>
+                        <td>Python</td>
+                        <td>DBMS</td>
+                        <td>Web Technology</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        &copy; 2026 CAMU Schedule. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7ed9dbcc-17df-4c99-a482-7a7146ca772f" />
 
 
 ## RESULT:

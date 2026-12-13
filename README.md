@@ -118,6 +118,8 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
+
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7ed9dbcc-17df-4c99-a482-7a7146ca772f" />
 
 
